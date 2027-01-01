@@ -1,6 +1,6 @@
 // Business details used on every page. Change here, then run: node build.mjs
 export default {
-  siteUrl: 'https://YOUR-DOMAIN.com', // IMPORTANT: put the real domain here before publishing (no slash at the end)
+  siteUrl: 'https://mukund-nu.vercel.app', // change this when you connect your own domain (no slash at the end)
   name: 'Mukund Tours & Travels',
   contact: 'D.R. Rajesh',
   phones: ['7418520656', '8608564762'],
